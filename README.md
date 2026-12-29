@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # awesome-bist
 
 [![links](https://github.com/onuryuksel17/awesome-bist/actions/workflows/links.yml/badge.svg)](https://github.com/onuryuksel17/awesome-bist/actions/workflows/links.yml)
@@ -62,6 +64,7 @@ Eklemek istediğiniz bir kaynak mı var? Harika! Kurallar kısa:
 3. **Çalışan ve güncel kaynaklar.** Kod depoları son 12 ayda güncellenmiş olmalı.
 4. **Açık kaynak ve ücretsiz öncelikli.** Ücretli bir kaynak ekliyorsanız açıklamaya `(ücretli)` yazın.
 5. **Reklam yok.** Kişisel bloglar ve kurs satış sayfaları yerine kalıcı, kaynak niteliğinde içerikler.
+6. **Her iki dosyayı da güncelleyin.** Yeni kaynak eklerken aynı bağlantıyı `README.md` ve `README.en.md` dosyalarına ekleyin.
 
 Bağlantılar her PR'da ve haftalık olarak otomatik kontrol edilir.
 
